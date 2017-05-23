@@ -1,0 +1,27 @@
+How to add the files to a new project in xamarin for visual studio:
+1- click new project.
+
+2- from the left side expand C# and select Android.
+
+3- in the middle select blank app(android).
+
+4- at the bottom give it any name.
+
+5- a new project is created in the directory (by default) "C:\Users\YOUR USERNAME\Documents\Visual Studio    
+   2013\Projects\App1"
+
+6- at this point i recommend that you build the solution from Build-->Build solution.
+
+7- now you are good, download the files.
+
+8- close the solution, and copy and replace the file "MainActivity.cs" to "C:\Users\YOUR USERNAME\Documents\Visual Studio 
+   2013\Projects\App1\App1"
+
+9- copy and replace the file "Resource.Designer.cs" to "C:\Users\YOUR USERNAME\Documents\Visual Studio 
+   2013\Projects\App1\App1\Resources"
+
+10-copy and replace the file "Main.axml" to "C:\Users\YOUR USERNAME\Documents\Visual Studio 
+   2013\Projects\App1\App1\Resources\layout"
+
+11-I also added an icon "calc.png" to the project which it needs to be in "C:\Users\YOUR USERNAME\Documents\Visual Studio 
+   2013\Projects\App1\App1\Resources\drawable"
